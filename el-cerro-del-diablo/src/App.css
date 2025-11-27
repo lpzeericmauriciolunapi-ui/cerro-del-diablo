@@ -337,3 +337,70 @@
     font-size: 24px;
   }
 }
+
+/* === HISTORIA DEL JUEGO === */
+.game-story-section {
+  background-color: #000;
+  padding: 30px;
+  border-radius: 10px;
+  margin-top: 40px;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
+
+.story-title {
+  color: red;
+  font-size: 2rem;
+  border-bottom: 2px solid red;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.story-author {
+  color: #ccc;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.story-subtitle {
+  color: red;
+  margin-top: 25px;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.story-paragraph {
+  color: white;
+  line-height: 1.8;
+  margin: 10px 0;
+  text-align: justify;
+}
+
+.story-quote {
+  color: #ff4d4d;
+  border-left: 4px solid red;
+  padding-left: 15px;
+  margin: 20px 0;
+  font-style: italic;
+}
+
+.story-divider {
+  border: none;
+  border-top: 1px solid red;
+  margin: 30px 0;
+  opacity: 0.5;
+}
+
+.story-list {
+  color: white;
+  line-height: 1.8;
+  margin-left: 20px;
+}
+
+.story-ending {
+  color: #ff4d4d;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 30px;
+  font-size: 1.1rem;
+}

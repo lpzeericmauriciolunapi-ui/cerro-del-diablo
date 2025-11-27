@@ -101,6 +101,64 @@ const App: React.FC = () => {
                 </div>
               </div>
             </div>
+            {/* Nueva sección: Historia del Juego */}
+{/* Nueva sección: Historia del Juego */}
+<div className="text-image-container">
+  <div className="story-box game-story-section">
+    <h2 className="story-title">Historia del Juego</h2>
+
+    <p className="story-author">
+      <strong>Desarrollado por Diego Gabriel Marca Jimenez</strong>
+    </p>
+
+    <h3 className="story-subtitle">El cerro del Diablo</h3>
+    <p className="story-paragraph">
+      El protagonista es <strong>Adiel</strong>, un escalador andino cuyo espíritu indomable solo es igualado por su determinación.
+      Su vida se desarrolla en un pequeño pueblo boliviano, ahora devastado por una sequía antinatural y una plaga que marchita la vida.
+      Los arroyos de deshielo, fuente vital de los glaciares, se han secado, y la tierra ha dejado de dar fruto.
+    </p>
+
+    <blockquote className="story-quote">
+      “El Diablo ha ascendido de las profundidades, y las montañas ya no protegen... son su trono.”
+    </blockquote>
+
+    <p className="story-paragraph">
+      Los ancianos confirman la verdad escalofriante: el responsable es el <strong>Supay (Tío)</strong>, que ha ascendido de las profundidades
+      para tomar posesión de las cimas sagradas, utilizando las montañas como un trono para corromper el agua y sembrar la desgracia.
+      Para los Apu, los imponentes picos ya no son guardianes; son fortalezas del mal.
+    </p>
+
+    <h3 className="story-subtitle">La decisión</h3>
+    <p className="story-paragraph">
+      Adiel toma la decisión más peligrosa de su vida: escalar las montañas más grandes de Bolivia para confrontar al mal en su propia casa.
+      Es una misión de supervivencia; si el Diablo no es desterrado, su pueblo morirá de sed.
+    </p>
+
+    <hr className="story-divider" />
+
+    <h3 className="story-subtitle">Las pruebas del Supay</h3>
+    <ul className="story-list">
+      <li><strong>Huayna Potosí:</strong> Tormentas de nieve y vientos huracanados buscan quebrantar la moral de Adiel.</li>
+      <li><strong>Sajama:</strong> El mal de altura lo sumerge en alucinaciones y voces del Diablo, que intenta hacerlo rendirse.</li>
+      <li><strong>Illimani:</strong> El último ascenso, donde la montaña misma se vuelve enemiga y el Diablo ofrece un trato tentador.</li>
+    </ul>
+
+    <blockquote className="story-quote">
+      “Riqueza, poder, agua… todo lo que tu pueblo desea, a cambio de tu alma.”
+    </blockquote>
+
+    <h3 className="story-subtitle">El desenlace</h3>
+    <p className="story-paragraph">
+      Adiel, armado con la fuerza que le da la desesperación y el amor por su gente, rechaza la tentación.
+      En un enfrentamiento final, logra desterrar al Supay de la cima, obligándolo a regresar a las profundidades.
+      El hielo vuelve a fluir, los ríos renacen, y el espíritu de la montaña finalmente es liberado.
+    </p>
+
+    <p className="story-ending">
+      “Las montañas recordarán su nombre. El Diablo ha caído, pero el coraje de Adiel perdura.”
+    </p>
+  </div>
+</div>
           </div>
 
           {/* Barra lateral a la derecha (con detalles del juego y requisitos) */}
