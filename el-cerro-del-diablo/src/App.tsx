@@ -123,7 +123,7 @@ const App: React.FC = () => {
     </blockquote>
 
     <p className="story-paragraph">
-      Los ancianos confirman la verdad escalofriante: el responsable es el <strong>Supay (Tío)</strong>, que ha ascendido de las profundidades
+      Los ancianos confiron la verdad escalofriante: el responsable es el <strong>Supay (Tío)</strong>, que ha ascendido de las profundidades
       para tomar posesión de las cimas sagradas, utilizando las montañas como un trono para corromper el agua y sembrar la desgracia.
       Para los Apu, los imponentes picos ya no son guardianes; son fortalezas del mal.
     </p>
