@@ -1,0 +1,339 @@
+/* Fondo de la aplicación */
+.app {
+  position: relative;
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1500&q=80")
+    center/cover no-repeat;
+  color: #fff;
+  font-family: "Montserrat", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Overlay oscuro */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+}
+
+/* Estilos del Header */
+.header {
+  position: relative;
+  z-index: 10;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.logo-icon {
+  background: #e63946;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.logo-title {
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.menu {
+  display: flex;
+  gap: 12px;
+}
+
+.btn {
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+  font-weight: 500;
+  color: #fff;
+}
+
+.btn.outline {
+  background: transparent;
+  border: 2px solid #fff;
+}
+
+.btn.primary {
+  background: #e63946;
+}
+
+/* Estilos del contenido principal */
+.content {
+  position: relative;
+  z-index: 10;
+  padding: 80px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Estilos del Título */
+.title {
+  font-size: 42px;
+  font-weight: 700;
+  max-width: 800px;
+}
+
+/* Contenedor principal con flexbox */
+.content-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-top: 40px;
+}
+
+/* Contenedor del contenido principal */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Estilos del Subtítulo */
+.subtitle {
+  margin-top: 20px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #ddd;
+  max-width: 650px;
+}
+
+/* Contenedor para alinear el texto y las imágenes */
+.text-image-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+}
+
+/* Estilos para la imagen de quieto.png */
+.quieto-image {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilos para la imagen de sprite_0.png */
+.sprite-image {
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo del cuadro de la historia */
+.story-box {
+  max-width: 650px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-left: 4px solid #e63946;
+  border-radius: 6px;
+}
+
+.story-box h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+}
+
+.story-box p {
+  line-height: 1.6;
+  color: #ddd;
+}
+
+/* Barra lateral derecha */
+.right-sidebar {
+  width: 300px;
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  flex-shrink: 0;
+}
+
+.details-box, .requirements-box {
+  margin-bottom: 20px;
+}
+
+.details-box h3, .requirements-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.details-box ul, .requirements-box ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.details-box li, .requirements-box li {
+  font-size: 16px;
+  color: #ddd;
+  margin-bottom: 8px;
+}
+
+/* Botones de descarga */
+.download-btn {
+  padding: 14px 26px;
+  font-size: 16px;
+  font-weight: bold;
+  background: #e63946;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s;
+}
+
+.download-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Botón de descarga principal */
+.main-download {
+  align-self: flex-start;
+  font-size: 18px;
+}
+
+/* Botones de descarga en la barra lateral */
+.right-sidebar .download-btn {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+/* Nueva sección de desarrollo */
+.development-section {
+  margin-top: 40px;
+}
+
+.developer-card {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 12px;
+  border-left: 6px solid #e63946;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+.developer-card h2 {
+  color: #e63946;
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #333;
+  padding-bottom: 10px;
+}
+
+.developer-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.developer-info h3, .developer-details h3 {
+  color: #fff;
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.developer-info ul {
+  list-style: none;
+  padding: 0;
+}
+
+.developer-info li {
+  padding: 8px 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #ddd;
+  border-bottom: 1px solid #333;
+}
+
+.developer-info li:last-child {
+  border-bottom: none;
+}
+
+.developer-info li strong {
+  color: #fff;
+}
+
+.developer-details p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill-tag {
+  background: #e63946;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .content-container {
+    flex-direction: column;
+  }
+  
+  .right-sidebar {
+    width: 100%;
+    max-width: 500px;
+  }
+  
+  .text-image-container {
+    flex-direction: column;
+  }
+  
+  .quieto-image, .sprite-image {
+    max-width: 100%;
+  }
+  
+  .developer-content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .content {
+    padding: 40px 20px;
+  }
+  
+  .title {
+    font-size: 32px;
+  }
+  
+  .header {
+    padding: 20px;
+  }
+  
+  .developer-card {
+    padding: 20px;
+  }
+  
+  .developer-card h2 {
+    font-size: 24px;
+  }
+}
